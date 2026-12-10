@@ -11,6 +11,9 @@ mcp-servers-for-revit enables AI clients like Claude, Cline, and other MCP-compa
 > [!NOTE]
 > This is a fork of the original [revit-mcp](https://github.com/mcp-servers-for-revit/revit-mcp) project with additional tools and functionality improvements.
 
+> [!IMPORTANT]
+> Team installation for Revit 2025 with Claude Desktop and Claude Code: see [TEAM_SETUP.md](TEAM_SETUP.md).
+
 ## Key Features
 
 - **124 MCP tools** — project info, model health, clash detection, element CRUD, batch operations, data export (PDF/DWG/IFC/CSV)
